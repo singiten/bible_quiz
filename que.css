@@ -1,0 +1,103 @@
+body {
+  font-family: "Noto Sans Ethiopic", sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: brown;
+}
+
+h1 {
+  color: white;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.quiz-btn {
+  background-color: #3498db;
+  color: white;
+  padding: 20px 40px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quiz-btn:hover {
+  background-color: #2980b9;
+}
+.navi {
+    position: fixed; /* Keeps it at the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    gap: 6rem;
+    padding: 1rem 2rem;
+    background-color: #5C4033;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: larger;
+    font-family: "Inter", "Poppins", sans-serif;
+    z-index: 1000; /* Ensures it stays above other content */
+}
+
+/* Add margin to body content so it doesn't hide behind the fixed nav */
+body {
+    margin-top: 80px; /* Adjust based on nav height */
+}
+
+.navi a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: color 0.25s ease, border-bottom 0.25s ease;
+    padding-bottom: 4px;
+}
+
+.navi a:hover {
+    color: orange;
+    border-bottom: 2px solid #0077cc;
+}
+
+.navi a.active {
+    color: #0077cc;
+    border-bottom: 2px solid #0077cc;
+}
+
+.footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  min-height: 60px; /* allows it to grow if needed */
+  max-height: 70px;
+  background-color: #5C4033; /* rich brown */
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap; /* allows text to wrap */
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem;
+  font-size: 0.9rem;
+  font-family: "Inter", "Poppins", sans-serif;
+  z-index: 999;
+  box-sizing: border-box;
+  right: 0;
+}
+
+
+.footer a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 2px;
+    margin-right: 2px;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: orange;
+}

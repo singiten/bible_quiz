@@ -1,0 +1,137 @@
+body {
+  font-family: "Noto Sans Ethiopic", sans-serif;
+  background-color: brown;
+  text-align: center;
+  padding: 30px;
+  
+}
+
+h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(6, 60px);
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.grid-item {
+  background-color: #3498db;
+  color: white;
+  font-size: 1.2em;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.grid-item:hover {
+  background-color: #2980b9;
+}
+
+#question-box {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 60%;
+}
+
+.hidden {
+  display: none;
+}
+
+.option-btn {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option-btn:hover {
+  background: yellow;
+}
+
+#feedback {
+  font-weight: bold;
+  margin-top: 15px;
+}
+.navi {
+    position: fixed; /* Keeps it at the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    gap: 6rem;
+    padding: 1rem 2rem;
+    background-color: #5C4033;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: larger;
+    font-family: "Inter", "Poppins", sans-serif;
+    z-index: 1000; /* Ensures it stays above other content */
+}
+
+/* Add margin to body content so it doesn't hide behind the fixed nav */
+body {
+    margin-top: 80px; /* Adjust based on nav height */
+}
+
+.navi a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: color 0.25s ease, border-bottom 0.25s ease;
+    padding-bottom: 4px;
+}
+
+.navi a:hover {
+    color: orange;
+    border-bottom: 2px solid #0077cc;
+}
+
+.navi a.active {
+    color: #0077cc;
+    border-bottom: 2px solid #0077cc;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  min-height: 60px; /* allows it to grow if needed */
+  background-color: #5C4033; /* rich brown */
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap; /* allows text to wrap */
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem;
+  font-size: 0.9rem;
+  font-family: "Inter", "Poppins", sans-serif;
+  z-index: 999;
+  box-sizing: border-box;
+  left: 0;
+}
+
+
+.footer a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 2px;
+    margin-right: 2px;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: orange;
+}
